@@ -12,6 +12,7 @@ import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as AperitivoValdarnoProvinciaArezzoRouteImport } from './routes/aperitivo-valdarno-provincia-arezzo'
 import { Route as CateringMatrimoniEventiArezzoValdarnoRouteImport } from './routes/catering-matrimoni-eventi-arezzo-valdarno'
+import { Route as CenaDiCapodannoValdarnoRouteImport } from './routes/cena-di-capodanno-valdarno'
 import { Route as CookiePolicyRouteImport } from './routes/cookie-policy'
 import { Route as MenuRouteImport } from './routes/menu'
 import { Route as MenuNataleEventiRistorantiArezzoProvinciaRouteImport } from './routes/menu-natale-eventi-ristoranti-arezzo-provincia'
@@ -36,6 +37,11 @@ const CateringMatrimoniEventiArezzoValdarnoRoute =
     path: '/catering-matrimoni-eventi-arezzo-valdarno',
     getParentRoute: () => rootRouteImport,
   } as any)
+const CenaDiCapodannoValdarnoRoute = CenaDiCapodannoValdarnoRouteImport.update({
+  id: '/cena-di-capodanno-valdarno',
+  path: '/cena-di-capodanno-valdarno',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const CookiePolicyRoute = CookiePolicyRouteImport.update({
   id: '/cookie-policy',
   path: '/cookie-policy',
@@ -73,6 +79,7 @@ export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/aperitivo-valdarno-provincia-arezzo': typeof AperitivoValdarnoProvinciaArezzoRoute
   '/catering-matrimoni-eventi-arezzo-valdarno': typeof CateringMatrimoniEventiArezzoValdarnoRoute
+  '/cena-di-capodanno-valdarno': typeof CenaDiCapodannoValdarnoRoute
   '/cookie-policy': typeof CookiePolicyRoute
   '/menu': typeof MenuRoute
   '/menu-natale-eventi-ristoranti-arezzo-provincia': typeof MenuNataleEventiRistorantiArezzoProvinciaRoute
@@ -84,6 +91,7 @@ export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/aperitivo-valdarno-provincia-arezzo': typeof AperitivoValdarnoProvinciaArezzoRoute
   '/catering-matrimoni-eventi-arezzo-valdarno': typeof CateringMatrimoniEventiArezzoValdarnoRoute
+  '/cena-di-capodanno-valdarno': typeof CenaDiCapodannoValdarnoRoute
   '/cookie-policy': typeof CookiePolicyRoute
   '/menu': typeof MenuRoute
   '/menu-natale-eventi-ristoranti-arezzo-provincia': typeof MenuNataleEventiRistorantiArezzoProvinciaRoute
@@ -96,6 +104,7 @@ export interface FileRoutesById {
   '/': typeof IndexRoute
   '/aperitivo-valdarno-provincia-arezzo': typeof AperitivoValdarnoProvinciaArezzoRoute
   '/catering-matrimoni-eventi-arezzo-valdarno': typeof CateringMatrimoniEventiArezzoValdarnoRoute
+  '/cena-di-capodanno-valdarno': typeof CenaDiCapodannoValdarnoRoute
   '/cookie-policy': typeof CookiePolicyRoute
   '/menu': typeof MenuRoute
   '/menu-natale-eventi-ristoranti-arezzo-provincia': typeof MenuNataleEventiRistorantiArezzoProvinciaRoute
@@ -109,6 +118,7 @@ export interface FileRouteTypes {
     | '/'
     | '/aperitivo-valdarno-provincia-arezzo'
     | '/catering-matrimoni-eventi-arezzo-valdarno'
+    | '/cena-di-capodanno-valdarno'
     | '/cookie-policy'
     | '/menu'
     | '/menu-natale-eventi-ristoranti-arezzo-provincia'
@@ -120,6 +130,7 @@ export interface FileRouteTypes {
     | '/'
     | '/aperitivo-valdarno-provincia-arezzo'
     | '/catering-matrimoni-eventi-arezzo-valdarno'
+    | '/cena-di-capodanno-valdarno'
     | '/cookie-policy'
     | '/menu'
     | '/menu-natale-eventi-ristoranti-arezzo-provincia'
@@ -131,6 +142,7 @@ export interface FileRouteTypes {
     | '/'
     | '/aperitivo-valdarno-provincia-arezzo'
     | '/catering-matrimoni-eventi-arezzo-valdarno'
+    | '/cena-di-capodanno-valdarno'
     | '/cookie-policy'
     | '/menu'
     | '/menu-natale-eventi-ristoranti-arezzo-provincia'
@@ -143,6 +155,7 @@ export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   AperitivoValdarnoProvinciaArezzoRoute: typeof AperitivoValdarnoProvinciaArezzoRoute
   CateringMatrimoniEventiArezzoValdarnoRoute: typeof CateringMatrimoniEventiArezzoValdarnoRoute
+  CenaDiCapodannoValdarnoRoute: typeof CenaDiCapodannoValdarnoRoute
   CookiePolicyRoute: typeof CookiePolicyRoute
   MenuRoute: typeof MenuRoute
   MenuNataleEventiRistorantiArezzoProvinciaRoute: typeof MenuNataleEventiRistorantiArezzoProvinciaRoute
@@ -172,6 +185,13 @@ declare module '@tanstack/react-router' {
       path: '/catering-matrimoni-eventi-arezzo-valdarno'
       fullPath: '/catering-matrimoni-eventi-arezzo-valdarno'
       preLoaderRoute: typeof CateringMatrimoniEventiArezzoValdarnoRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/cena-di-capodanno-valdarno': {
+      id: '/cena-di-capodanno-valdarno'
+      path: '/cena-di-capodanno-valdarno'
+      fullPath: '/cena-di-capodanno-valdarno'
+      preLoaderRoute: typeof CenaDiCapodannoValdarnoRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/cookie-policy': {
@@ -224,6 +244,7 @@ const rootRouteChildren: RootRouteChildren = {
   AperitivoValdarnoProvinciaArezzoRoute: AperitivoValdarnoProvinciaArezzoRoute,
   CateringMatrimoniEventiArezzoValdarnoRoute:
     CateringMatrimoniEventiArezzoValdarnoRoute,
+  CenaDiCapodannoValdarnoRoute: CenaDiCapodannoValdarnoRoute,
   CookiePolicyRoute: CookiePolicyRoute,
   MenuRoute: MenuRoute,
   MenuNataleEventiRistorantiArezzoProvinciaRoute:

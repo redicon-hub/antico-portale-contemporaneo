@@ -7,6 +7,7 @@ import { Manifesto, FourWomen, Kitchen, Bao, ChefRagu } from "@/components/home/
 import { MenuGallery, FishFriday, Aperitivo, Place } from "@/components/home/Gallery";
 import { Reviews, Booking } from "@/components/home/Closing";
 import { Faq } from "@/components/home/Faq";
+import { NewYearCta } from "@/components/home/NewYearCta";
 import { SpecialMenusCta } from "@/components/home/SpecialMenusCta";
 import { CateringCta } from "@/components/home/CateringCta";
 import { faqCopy } from "@/lib/faq-content";
@@ -117,6 +118,7 @@ function Home() {
       <Header />
       <main>
         <Hero />
+        <NewYearCta />
         <SpecialMenusCta />
         <Manifesto />
         <FourWomen />
